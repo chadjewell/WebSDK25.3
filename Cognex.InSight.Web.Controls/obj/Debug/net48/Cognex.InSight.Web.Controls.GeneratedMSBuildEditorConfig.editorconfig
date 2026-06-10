@@ -1,0 +1,8 @@
+is_global = true
+build_property.RootNamespace = Cognex.InSight.Web.Controls
+build_property.ProjectDir = C:\Users\cjewell\Downloads\InSightWebSDK-25.3.0\SampleCode\dotnet\WindowsFormsApp\Cognex.InSight.Web.Controls\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.CsWinRTUseWindowsUIXamlProjections = false
+build_property.EffectiveAnalysisLevelStyle = 
+build_property.EnableCodeStyleSeverity = 

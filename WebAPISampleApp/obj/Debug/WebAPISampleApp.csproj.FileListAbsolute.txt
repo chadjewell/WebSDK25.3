@@ -1,0 +1,16 @@
+C:\Users\cjewell\Downloads\InSightWebSDK-25.3.0\SampleCode\dotnet\WindowsFormsApp\WebAPISampleApp\bin\Debug\WebAPISampleApp.exe.config
+C:\Users\cjewell\Downloads\InSightWebSDK-25.3.0\SampleCode\dotnet\WindowsFormsApp\WebAPISampleApp\bin\Debug\WebAPISampleApp.exe
+C:\Users\cjewell\Downloads\InSightWebSDK-25.3.0\SampleCode\dotnet\WindowsFormsApp\WebAPISampleApp\bin\Debug\WebAPISampleApp.pdb
+C:\Users\cjewell\Downloads\InSightWebSDK-25.3.0\SampleCode\dotnet\WindowsFormsApp\WebAPISampleApp\bin\Debug\Cognex.InSight.Web.Controls.dll
+C:\Users\cjewell\Downloads\InSightWebSDK-25.3.0\SampleCode\dotnet\WindowsFormsApp\WebAPISampleApp\bin\Debug\Cognex.InSight.Web.dll
+C:\Users\cjewell\Downloads\InSightWebSDK-25.3.0\SampleCode\dotnet\WindowsFormsApp\WebAPISampleApp\bin\Debug\websocket-sharp-standard.dll
+C:\Users\cjewell\Downloads\InSightWebSDK-25.3.0\SampleCode\dotnet\WindowsFormsApp\WebAPISampleApp\bin\Debug\Cognex.InSight.Web.Controls.pdb
+C:\Users\cjewell\Downloads\InSightWebSDK-25.3.0\SampleCode\dotnet\WindowsFormsApp\WebAPISampleApp\bin\Debug\Cognex.InSight.Web.pdb
+C:\Users\cjewell\Downloads\InSightWebSDK-25.3.0\SampleCode\dotnet\WindowsFormsApp\WebAPISampleApp\obj\Debug\WebAPISampleApp.csproj.AssemblyReference.cache
+C:\Users\cjewell\Downloads\InSightWebSDK-25.3.0\SampleCode\dotnet\WindowsFormsApp\WebAPISampleApp\obj\Debug\WebAPISampleApp.MainForm.resources
+C:\Users\cjewell\Downloads\InSightWebSDK-25.3.0\SampleCode\dotnet\WindowsFormsApp\WebAPISampleApp\obj\Debug\WebAPISampleApp.Properties.Resources.resources
+C:\Users\cjewell\Downloads\InSightWebSDK-25.3.0\SampleCode\dotnet\WindowsFormsApp\WebAPISampleApp\obj\Debug\WebAPISampleApp.csproj.GenerateResource.cache
+C:\Users\cjewell\Downloads\InSightWebSDK-25.3.0\SampleCode\dotnet\WindowsFormsApp\WebAPISampleApp\obj\Debug\WebAPISampleApp.csproj.CoreCompileInputs.cache
+C:\Users\cjewell\Downloads\InSightWebSDK-25.3.0\SampleCode\dotnet\WindowsFormsApp\WebAPISampleApp\obj\Debug\WebAPISa.FB3A30EA.Up2Date
+C:\Users\cjewell\Downloads\InSightWebSDK-25.3.0\SampleCode\dotnet\WindowsFormsApp\WebAPISampleApp\obj\Debug\WebAPISampleApp.exe
+C:\Users\cjewell\Downloads\InSightWebSDK-25.3.0\SampleCode\dotnet\WindowsFormsApp\WebAPISampleApp\obj\Debug\WebAPISampleApp.pdb

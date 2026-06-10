@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "U8FBFdQua4Q=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\cjewell\\Downloads\\InSightWebSDK-25.3.0\\SampleCode\\dotnet\\WindowsFormsApp\\Cognex.InSight.Web.Controls\\Cognex.InSight.Web.Controls.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\cjewell\\.nuget\\packages\\newtonsoft.json\\13.0.4\\newtonsoft.json.13.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}
